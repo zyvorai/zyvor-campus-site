@@ -4,11 +4,15 @@
 
 **Your semester. Rated remarkable.**
 
-Public marketing site for Zyvor Campus — Campus Premiere edition. The application source is private; this repository holds website content only.
+Zyvor Campus is self-hosted school and college operations software, for students, faculty, finance, library and parents. This is a foundation release, **not production-certified**. [Website](https://zyvorai.github.io/zyvor-campus-site/)
+
+The application source is private; this repository holds website content only.
 
 <img src="docs/assets/hero.svg" width="100%" alt="Zyvor Campus">
 
 ## Try the lab
+
+The lab is a single test machine and did not answer when this page was last checked. If it does not load, write to sales@zyvor.dev.
 
 [https://175-110-122-71.sslip.io:20443](https://175-110-122-71.sslip.io:20443)
 
