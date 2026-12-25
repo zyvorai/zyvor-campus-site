@@ -1,3 +1,7 @@
+<img src="docs/assets/hero.svg" width="100%" alt="Zyvor Campus">
+
+**One self-hosted place to run a school or college.**
+
 # Zyvor Campus
 
 [Client overview (PDF)](docs/Zyvor-Campus-Client-Overview.pdf)
@@ -8,7 +12,6 @@ Zyvor Campus is self-hosted school and college operations software, for students
 
 The application source is private; this repository holds website content only.
 
-<img src="docs/assets/hero.svg" width="100%" alt="Zyvor Campus">
 
 ## Try the lab
 
