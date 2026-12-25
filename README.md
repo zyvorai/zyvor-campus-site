@@ -6,7 +6,7 @@
 
 Public marketing site for Zyvor Campus — Campus Premiere edition. The application source is private; this repository holds website content only.
 
-![Zyvor Campus](docs/assets/readme-hero.png)
+<img src="docs/assets/hero.svg" width="100%" alt="Zyvor Campus">
 
 ## Try the lab
 
