@@ -15,26 +15,7 @@ The application source is private; this repository holds website content only.
 
 ## Try the lab
 
-The lab is a single test machine and did not answer when this page was last checked. If it does not load, write to sales@zyvor.dev.
-
-[https://175-110-122-71.sslip.io:20443](https://175-110-122-71.sslip.io:20443)
-
-1. Use the URL with **`:20443`** (required).
-2. Self-signed lab TLS → **Advanced → Proceed**.
-3. On Sign in, tap **Student demo** / **Admin demo**, or sign in manually.
-
-**Password (all demo roles):** `CampusDemo!2026`
-
-| Role | Email |
-|------|--------|
-| Student | `student@campus.local` |
-| Admin | `admin@campus.local` |
-| Faculty | `faculty@campus.local` |
-| Finance | `finance@campus.local` |
-| Librarian | `librarian@campus.local` |
-| Parent | `parent@campus.local` |
-
-Demo cast only — never reuse on a real campus.
+The hosted demo is offline at the moment. For a walkthrough, write to sales@zyvor.dev.
 
 ## Honest cuts
 
