@@ -27,7 +27,7 @@ The hosted demo is offline at the moment. For a walkthrough, write to sales@zyvo
 
 sales@zyvor.dev · security@zyvor.dev
 
-© 2026 Zyvor AI Labs
+© 2027 Zyvor AI Labs
 
 ## Licence
 
